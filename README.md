@@ -1,1 +1,1 @@
-#ART PAGE.
+# Art Page
